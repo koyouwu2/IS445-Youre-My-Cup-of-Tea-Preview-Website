@@ -1,0 +1,62 @@
+{
+  "Floral": {
+    "audio": "family_0.wav",
+    "source": "Floral.m4a",
+    "tea_count": 66,
+    "percent": 48.5
+  },
+  "Fruity": {
+    "audio": "family_1.wav",
+    "source": "Fruity.m4a",
+    "tea_count": 36,
+    "percent": 26.5
+  },
+  "Sweet": {
+    "audio": "family_2.wav",
+    "source": "Sweet.m4a",
+    "tea_count": 85,
+    "percent": 62.5
+  },
+  "Nutty & grain": {
+    "audio": "family_3.wav",
+    "source": "Nutty.m4a",
+    "tea_count": 32,
+    "percent": 23.5
+  },
+  "Roasted & smoky": {
+    "audio": "family_4.wav",
+    "source": "Roasted.m4a",
+    "tea_count": 18,
+    "percent": 13.2
+  },
+  "Earthy & woody": {
+    "audio": "family_5.wav",
+    "source": "Earthy.m4a",
+    "tea_count": 19,
+    "percent": 14.0
+  },
+  "Vegetal & herbal": {
+    "audio": "family_6.wav",
+    "source": "Vegetal.m4a",
+    "tea_count": 25,
+    "percent": 18.4
+  },
+  "Mineral & savory": {
+    "audio": "family_7.wav",
+    "source": "Mineral.m4a",
+    "tea_count": 12,
+    "percent": 8.8
+  },
+  "Taste & mouthfeel": {
+    "audio": "family_8.wav",
+    "source": "Taste.m4a",
+    "tea_count": 42,
+    "percent": 30.9
+  },
+  "Other descriptors": {
+    "audio": "family_9.wav",
+    "source": "Other.m4a",
+    "tea_count": 34,
+    "percent": 25.0
+  }
+}
