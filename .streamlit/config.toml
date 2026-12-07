@@ -1,1 +1,9 @@
-#streamlit
+[server]
+enableStaticServing = true
+[theme]
+base = "light"
+primaryColor = "#514A37"
+backgroundColor = "#EAE5D6"
+secondaryBackgroundColor = "#D8D2BF"
+textColor = "#302B23"
+font = "sans serif"
