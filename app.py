@@ -11,7 +11,7 @@ import base64
 
 import streamlit as st
 import streamlit.components.v1 as components
-from tea_match_ranker import rank_teas, ranking_spec, selected_values as ranking_selected_values
+from tea_match_ranker import rank_teas, ranking_spec
 from tea_comparison import render_comparison
 import os
 
@@ -559,7 +559,7 @@ if __name__ == "__main__":
             use_container_width=True
         )
 
-        selected_ids = ranking_selected_values(event, "tea_pick", "id")
+        selected_ids = selected_values(event, "tea_pick", "id")
         selected_ids = [i for i in selected_ids if i in set(ranked["id"])]
         with st.expander("Ranking details (table)"):
             st.dataframe(ranked[["name_en", "body", "caffeine_level", "match_score"]].rename(columns={"match_score": "Match score (%)"}), hide_index=True, use_container_width=True)
