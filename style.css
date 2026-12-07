@@ -41,3 +41,9 @@ hr { border-color:var(--line) !important; }
 .stApp a {color:#514A37; text-decoration:underline; text-underline-offset:2px;}
 .stApp [data-testid="stMarkdownContainer"] p {line-height:1.65;}
 @media(max-width:640px){.hero-block{padding:.85rem 0 1.15rem;} .stApp .hero-block .hero{font-size:clamp(2.25rem,8vw,3.2rem) !important;} .section-rule{margin-top:1rem;} .byline{font-size:.78rem;}}
+
+/* Feedback revision: larger chapter headings and an editorial tea illustration. */
+.section-rule {font-size:clamp(1rem,1.7vw,1.2rem); font-weight:600; color:var(--ink); letter-spacing:.045em; padding:.9rem 0 .5rem;}
+.section-rule span:nth-child(2) {font-size:.85em; color:var(--muted); font-weight:500;}
+.detail-kicker {font-size:.95rem; font-weight:600;}
+.hero-tea {display:block; width:clamp(140px,22vw,220px); height:auto; margin:.25rem auto .8rem;}
