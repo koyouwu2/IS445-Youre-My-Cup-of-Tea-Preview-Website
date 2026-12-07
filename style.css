@@ -1,0 +1,43 @@
+/* AI-assisted redesign: editorial tea field guide; chart colors carry the data. */
+:root { color-scheme: light; --paper:#EAE5D6; --ink:#302B23; --muted:#6B6252; --line:#C9C1AE; --accent:#514A37; }
+.stApp { background:var(--paper); color:var(--ink); }
+[data-testid="stHeader"] { background:var(--paper); }
+.block-container { max-width:1200px; padding-top:3.25rem; padding-bottom:4rem; padding-left:clamp(1.1rem,4vw,3rem); padding-right:clamp(1.1rem,4vw,3rem); }
+.masthead,.section-rule { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem 1rem; color:var(--muted); font-size:.79rem; line-height:1.5; padding:.7rem 0; border-top:1px solid var(--line); }
+.masthead { border-bottom:1px solid var(--line); }
+.hero { font-family:Georgia,'Times New Roman',serif !important; font-size:clamp(2.8rem,6vw,5.4rem) !important; font-weight:400 !important; line-height:1.03 !important; letter-spacing:-.045em; color:var(--ink) !important; margin:1.4rem 0 .65rem !important; padding:0 !important; }
+.hero em { font-weight:400; }
+.intro { max-width:42rem; font-size:1.12rem; color:var(--muted); line-height:1.65; margin:0 0 .45rem; }
+.section-rule { margin-top:1.45rem; }
+.detail-kicker { color:var(--muted); font-size:.79rem; border-bottom:1px solid var(--line); padding:.6rem 0; margin-bottom:.15rem; }
+h1,h2,h3 { font-family:Georgia,'Times New Roman',serif !important; color:var(--ink) !important; font-weight:400 !important; letter-spacing:-.025em; }
+[data-testid="stMarkdownContainer"] h2 { font-size:clamp(1.9rem,3vw,2.55rem); line-height:1.15; }
+[data-testid="stMarkdownContainer"] h3 { font-size:1.7rem; }
+.stat-line { display:flex; gap:1.1rem; align-items:center; border-bottom:1px solid var(--line); padding:.25rem 0 1rem; margin:.25rem 0 .3rem; }
+.stat-line strong { font-family:Georgia,serif; font-weight:400; font-size:clamp(2.6rem,5vw,4rem); line-height:1; font-variant-numeric:tabular-nums; }
+.stat-line span { color:var(--muted); font-size:.88rem; line-height:1.55; }
+[data-testid="stCaptionContainer"] { color:var(--muted) !important; }
+[data-testid="stButton"] button { border:1px solid #938875; border-radius:4px; min-height:42px; font-weight:500; }
+[data-testid="stButton"] button:hover:not(:disabled) { background:#D8D2BF; border-color:var(--accent); color:var(--ink); }
+[data-testid="stTextInput"] input { min-height:42px; }
+[data-testid="stExpander"] details { border:1px solid var(--line); border-radius:4px; }
+button:focus-visible, input:focus-visible, [role="combobox"]:focus-visible, summary:focus-visible { outline:3px solid #514A37 !important; outline-offset:2px; }
+hr { border-color:var(--line) !important; }
+@media (max-width:640px) { .block-container { padding-top:2.5rem; } .section-rule { margin-top:1rem; } .stat-line { gap:.75rem; } }
+
+[data-testid="stVegaLiteChart"], iframe {background:transparent !important;}
+[data-testid="stCaptionContainer"] p {color:var(--muted) !important;}
+
+/* Screenshot-based editorial layout: centered masthead and quiet chapter rules. */
+.block-container {max-width:1120px; padding-top:2.6rem; padding-bottom:3.5rem;}
+.masthead {border-top:0; padding:.5rem 0 .75rem; text-transform:uppercase; letter-spacing:.08em;}
+.hero-block {text-align:center; padding:1.15rem 0 1.35rem; border-bottom:1px solid var(--line);}
+.stApp .hero-block .hero {font-size:clamp(2.55rem,5.9vw,4.9rem) !important; margin:.2rem 0 .5rem !important; text-align:center; line-height:1.12 !important; letter-spacing:-.045em;}
+.hero-block .hero em {font-style:normal;}
+.hero-subtitle {font-size:clamp(1rem,1.8vw,1.28rem); color:var(--muted); margin:.1rem 0 1.3rem; line-height:1.5;}
+.byline {font-size:.82rem; color:var(--muted); margin:0; line-height:1.55;}
+.section-rule {text-transform:uppercase; letter-spacing:.07em; font-size:.72rem; margin-top:1.4rem; padding:.75rem 0 .35rem;}
+.shortlist-rule {border-top:1px solid var(--line); margin-top:.55rem;}
+.stApp a {color:#514A37; text-decoration:underline; text-underline-offset:2px;}
+.stApp [data-testid="stMarkdownContainer"] p {line-height:1.65;}
+@media(max-width:640px){.hero-block{padding:.85rem 0 1.15rem;} .stApp .hero-block .hero{font-size:clamp(2.25rem,8vw,3.2rem) !important;} .section-rule{margin-top:1rem;} .byline{font-size:.78rem;}}

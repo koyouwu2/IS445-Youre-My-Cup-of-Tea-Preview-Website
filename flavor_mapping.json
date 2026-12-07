@@ -1,0 +1,382 @@
+{
+  "floral": {
+    "note": "floral",
+    "family": "Floral"
+  },
+  "orchid": {
+    "note": "orchid",
+    "family": "Floral"
+  },
+  "jasmine": {
+    "note": "jasmine",
+    "family": "Floral"
+  },
+  "rose": {
+    "note": "rose",
+    "family": "Floral"
+  },
+  "gardenia": {
+    "note": "gardenia",
+    "family": "Floral"
+  },
+  "chrysanthemum": {
+    "note": "chrysanthemum",
+    "family": "Floral"
+  },
+  "honey orchid": {
+    "note": "honey orchid",
+    "family": "Floral"
+  },
+  "lotus": {
+    "note": "lotus",
+    "family": "Floral"
+  },
+  "magnolia": {
+    "note": "magnolia",
+    "family": "Floral"
+  },
+  "osmanthus": {
+    "note": "osmanthus",
+    "family": "Floral"
+  },
+  "fruit": {
+    "note": "fruit",
+    "family": "Fruity"
+  },
+  "fruity": {
+    "note": "fruit",
+    "family": "Fruity"
+  },
+  "apricot": {
+    "note": "apricot",
+    "family": "Fruity"
+  },
+  "citrus": {
+    "note": "citrus",
+    "family": "Fruity"
+  },
+  "dates": {
+    "note": "dates",
+    "family": "Fruity"
+  },
+  "dried fruit": {
+    "note": "dried fruit",
+    "family": "Fruity"
+  },
+  "dried-fruit": {
+    "note": "dried fruit",
+    "family": "Fruity"
+  },
+  "jujube": {
+    "note": "jujube",
+    "family": "Fruity"
+  },
+  "longan": {
+    "note": "longan",
+    "family": "Fruity"
+  },
+  "melon": {
+    "note": "melon",
+    "family": "Fruity"
+  },
+  "muscatel": {
+    "note": "muscatel",
+    "family": "Fruity"
+  },
+  "pear": {
+    "note": "pear",
+    "family": "Fruity"
+  },
+  "plum": {
+    "note": "plum",
+    "family": "Fruity"
+  },
+  "stone fruit": {
+    "note": "stone fruit",
+    "family": "Fruity"
+  },
+  "white peach": {
+    "note": "white peach",
+    "family": "Fruity"
+  },
+  "wine": {
+    "note": "wine",
+    "family": "Fruity"
+  },
+  "sweet": {
+    "note": "sweet",
+    "family": "Sweet"
+  },
+  "honey": {
+    "note": "honey",
+    "family": "Sweet"
+  },
+  "caramel": {
+    "note": "caramel",
+    "family": "Sweet"
+  },
+  "almond": {
+    "note": "almond",
+    "family": "Nutty & grain"
+  },
+  "betel nut": {
+    "note": "betel nut",
+    "family": "Nutty & grain"
+  },
+  "chestnut": {
+    "note": "chestnut",
+    "family": "Nutty & grain"
+  },
+  "nutty": {
+    "note": "nutty",
+    "family": "Nutty & grain"
+  },
+  "malt": {
+    "note": "malt",
+    "family": "Nutty & grain"
+  },
+  "malty": {
+    "note": "malt",
+    "family": "Nutty & grain"
+  },
+  "sticky-rice": {
+    "note": "sticky-rice",
+    "family": "Nutty & grain"
+  },
+  "roasted": {
+    "note": "roasted",
+    "family": "Roasted & smoky"
+  },
+  "subtle-roast": {
+    "note": "subtle-roast",
+    "family": "Roasted & smoky"
+  },
+  "toasty": {
+    "note": "toasty",
+    "family": "Roasted & smoky"
+  },
+  "smoke": {
+    "note": "smoke",
+    "family": "Roasted & smoky"
+  },
+  "smoky": {
+    "note": "smoke",
+    "family": "Roasted & smoky"
+  },
+  "cocoa": {
+    "note": "cocoa",
+    "family": "Roasted & smoky"
+  },
+  "dark chocolate": {
+    "note": "dark chocolate",
+    "family": "Roasted & smoky"
+  },
+  "earth": {
+    "note": "earth",
+    "family": "Earthy & woody"
+  },
+  "earthy": {
+    "note": "earth",
+    "family": "Earthy & woody"
+  },
+  "wood": {
+    "note": "wood",
+    "family": "Earthy & woody"
+  },
+  "woody": {
+    "note": "wood",
+    "family": "Earthy & woody"
+  },
+  "pine": {
+    "note": "pine",
+    "family": "Earthy & woody"
+  },
+  "camphor": {
+    "note": "camphor",
+    "family": "Earthy & woody"
+  },
+  "leather": {
+    "note": "leather",
+    "family": "Earthy & woody"
+  },
+  "mushroom": {
+    "note": "mushroom",
+    "family": "Earthy & woody"
+  },
+  "vegetal": {
+    "note": "vegetal",
+    "family": "Vegetal & herbal"
+  },
+  "grass": {
+    "note": "grass",
+    "family": "Vegetal & herbal"
+  },
+  "grassy": {
+    "note": "grass",
+    "family": "Vegetal & herbal"
+  },
+  "bamboo": {
+    "note": "bamboo",
+    "family": "Vegetal & herbal"
+  },
+  "cucumber": {
+    "note": "cucumber",
+    "family": "Vegetal & herbal"
+  },
+  "hay": {
+    "note": "hay",
+    "family": "Vegetal & herbal"
+  },
+  "herbs": {
+    "note": "herbs",
+    "family": "Vegetal & herbal"
+  },
+  "lima bean": {
+    "note": "lima bean",
+    "family": "Vegetal & herbal"
+  },
+  "sweet corn": {
+    "note": "sweet corn",
+    "family": "Vegetal & herbal"
+  },
+  "sweet pea": {
+    "note": "sweet pea",
+    "family": "Vegetal & herbal"
+  },
+  "sweet potato": {
+    "note": "sweet potato",
+    "family": "Vegetal & herbal"
+  },
+  "mineral": {
+    "note": "mineral",
+    "family": "Mineral & savory"
+  },
+  "marine": {
+    "note": "marine",
+    "family": "Mineral & savory"
+  },
+  "umami": {
+    "note": "umami",
+    "family": "Mineral & savory"
+  },
+  "astringent": {
+    "note": "astringent",
+    "family": "Taste & mouthfeel"
+  },
+  "bitter": {
+    "note": "bitter",
+    "family": "Taste & mouthfeel"
+  },
+  "bitter-sweet": {
+    "note": "bitter-sweet",
+    "family": "Taste & mouthfeel"
+  },
+  "butter": {
+    "note": "butter",
+    "family": "Taste & mouthfeel"
+  },
+  "cream": {
+    "note": "cream",
+    "family": "Taste & mouthfeel"
+  },
+  "creamy": {
+    "note": "creamy",
+    "family": "Taste & mouthfeel"
+  },
+  "full": {
+    "note": "full",
+    "family": "Taste & mouthfeel"
+  },
+  "light": {
+    "note": "light",
+    "family": "Taste & mouthfeel"
+  },
+  "mellow": {
+    "note": "mellow",
+    "family": "Taste & mouthfeel"
+  },
+  "mild": {
+    "note": "mild",
+    "family": "Taste & mouthfeel"
+  },
+  "silky": {
+    "note": "silky",
+    "family": "Taste & mouthfeel"
+  },
+  "smooth": {
+    "note": "smooth",
+    "family": "Taste & mouthfeel"
+  },
+  "thick": {
+    "note": "thick",
+    "family": "Taste & mouthfeel"
+  },
+  "velvet": {
+    "note": "velvet",
+    "family": "Taste & mouthfeel"
+  },
+  "cooling": {
+    "note": "cooling",
+    "family": "Taste & mouthfeel"
+  },
+  "aged": {
+    "note": "aged",
+    "family": "Other descriptors"
+  },
+  "balanced": {
+    "note": "balanced",
+    "family": "Other descriptors"
+  },
+  "bold": {
+    "note": "bold",
+    "family": "Other descriptors"
+  },
+  "bright": {
+    "note": "bright",
+    "family": "Other descriptors"
+  },
+  "brisk": {
+    "note": "brisk",
+    "family": "Other descriptors"
+  },
+  "delicate": {
+    "note": "delicate",
+    "family": "Other descriptors"
+  },
+  "elegant": {
+    "note": "elegant",
+    "family": "Other descriptors"
+  },
+  "evolving": {
+    "note": "evolving",
+    "family": "Other descriptors"
+  },
+  "fragrant": {
+    "note": "fragrant",
+    "family": "Other descriptors"
+  },
+  "fresh": {
+    "note": "fresh",
+    "family": "Other descriptors"
+  },
+  "long": {
+    "note": "long",
+    "family": "Other descriptors"
+  },
+  "refreshing": {
+    "note": "refreshing",
+    "family": "Other descriptors"
+  },
+  "robust": {
+    "note": "robust",
+    "family": "Other descriptors"
+  },
+  "soothing": {
+    "note": "soothing",
+    "family": "Other descriptors"
+  },
+  "cinnamon": {
+    "note": "cinnamon",
+    "family": "Other descriptors"
+  }
+}
